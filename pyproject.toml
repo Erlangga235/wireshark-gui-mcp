@@ -1,0 +1,21 @@
+[project]
+name = "wireshark-mcp"
+version = "0.1.0"
+description = "Local Windows Wireshark MCP server (tshark + GUI screenshot)"
+readme = "README.md"
+authors = [
+    { name = "Erlangga235", email = "277284080+Erlangga235@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.0.0",
+    "pillow>=10.0",
+    "pydantic>=2.0",
+]
+
+[project.scripts]
+wireshark-mcp = "wireshark_mcp.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
