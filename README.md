@@ -13,7 +13,7 @@ A Windows Model Context Protocol (MCP) server for Wireshark. It lets AI agents c
 ## Requirements
 
 - Windows 10 or 11
-- [Wireshark](https://www.wireshark.org/) 4.2+ (enable Npcap loopback support during install if you need local loopback captures)
+- [Wireshark](https://www.wireshark.org/) 4.2+
 - Python 3.12+ and [uv](https://docs.astral.sh/uv/)
 
 ## Getting Started
